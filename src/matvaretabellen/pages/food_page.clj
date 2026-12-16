@@ -63,6 +63,11 @@
   (some-> constituent :measurement/quantity b/num
           (* (grams-to-kj-factor (-> constituent :constituent/nutrient :nutrient/id)))))
 
+(defn calculate-energy-pct [energy total-energy]
+  (if (zero? total-energy)
+    0
+    (int (* 100 (/ energy total-energy)))))
+
 (defn prepare-nutrition-table [db locale food]
   (let [constituents (filter (comp (set nutrition-table-row-ids)
                                    :nutrient/id
@@ -95,9 +100,7 @@
                  :data-numeric ""}
                 {:text (if (= id "Vann")
                          "-"
-                         (str (if (zero? total)
-                                0
-                                (int (* 100 (/ value total)))) " E%"))
+                         (str (calculate-energy-pct value total) " E%"))
                  :class "mvt-amount"
                  :data-justify "end"
                  :data-nowrap ""
@@ -368,7 +371,7 @@
                  value (or (get-constituent-energy constituent) 0)]
              [:tr
               [:th [:i18n :i18n/lookup (:nutrient/name (:constituent/nutrient constituent))]]
-              [:td (Math/round (* 100 (/ value total)))]]))))]]])
+              [:td (calculate-energy-pct value total)]]))))]]])
 
 (defn passepartout [& body]
   [:div {:class (m/c :grid :card) :data-center "xl" :data-pad "10"}
