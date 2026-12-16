@@ -19,9 +19,29 @@ siden. Du kan også se [Matvaretabellens
 kildekode](https://github.com/mattilsynet/matvaretabellen-deux) på Github for
 flere detaljer.
 
-Matvaretabellen har årlige oppdateringer på høsten. Det skjer få eller ingen
+Matvaretabellen har årlige oppdateringer i januar. Det skjer få eller ingen
 endringer i innholdet resten av året, så du kan trygt mellomlagre data hos deg
-selv. Vi ber om at Matvaretabellen oppgis som kilde når du bruker data fra oss.
+selv.
+
+<a id="vilkar"></a>
+## Lisens for bruk av data
+
+Data fra Matvaretabellen er tilgjengelig under lisensen [CC BY
+4.0](https://creativecommons.org/licenses/by/4.0) fra Creative Commons. Dette
+innebærer at dataene kan brukes fritt til alle formål, men du må angi
+kildehenvisning og om dataene er endret. Les [hele lisensteksten hos Creative
+Commons](https://creativecommons.org/licenses/by/4.0/legalcode.no).
+
+Ved bruk av data fra Matvaretabellen skal følgende kildehenvisning benyttes:
+
+```html
+<a href="https://www.matvaretabellen.no">Matvaretabellen 2026</a>. Mattilsynet.
+```
+
+### Datakvalitet og ansvar
+
+Dataene kan inneholde feil eller mangler. Mattilsynet gir ingen garanti for at
+informasjonen er korrekt, komplett eller oppdatert.
 
 <a id="matvarer"></a>
 ## Matvarer
